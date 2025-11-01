@@ -1,0 +1,265 @@
+{
+  "timestamp": "2025-11-01T12:26:26.555181+01:00",
+  "go_version": "go1.24.4",
+  "os": "darwin",
+  "arch": "arm64",
+  "num_cpu": 8,
+  "test_results": [
+    {
+      "name": "editor_startup",
+      "duration": 1369250,
+      "passed": true,
+      "target": 10000000,
+      "margin": -86.3075,
+      "category": "core",
+      "description": "Target: 10ms, Actual: 1.36925ms"
+    },
+    {
+      "name": "large_file_loading",
+      "duration": 4340125,
+      "passed": true,
+      "target": 50000000,
+      "margin": -91.31975,
+      "category": "core",
+      "description": "Target: 50ms, Actual: 4.340125ms"
+    },
+    {
+      "name": "input_response",
+      "duration": 1292,
+      "passed": true,
+      "target": 1000000,
+      "margin": -99.8708,
+      "category": "core",
+      "description": "Target: 1ms, Actual: 1.292µs"
+    },
+    {
+      "name": "mode_transition",
+      "duration": 292,
+      "passed": true,
+      "target": 100000,
+      "margin": -99.708,
+      "category": "core",
+      "description": "Target: 100µs, Actual: 292ns"
+    },
+    {
+      "name": "key_processing",
+      "duration": 125,
+      "passed": true,
+      "target": 100000,
+      "margin": -99.875,
+      "category": "core",
+      "description": "Target: 100µs, Actual: 125ns"
+    },
+    {
+      "name": "memory_pool_efficiency",
+      "duration": 0,
+      "passed": true,
+      "target": 199000,
+      "margin": -100,
+      "category": "memory",
+      "description": "Target: 199µs, Actual: 0s"
+    },
+    {
+      "name": "buffer_memory_leak",
+      "duration": 22681000,
+      "passed": true,
+      "target": 30720000,
+      "margin": -26.168619791666664,
+      "category": "memory",
+      "description": "Target: 30.72ms, Actual: 22.681ms"
+    },
+    {
+      "name": "gc_pressure",
+      "duration": 1000000,
+      "passed": true,
+      "target": 10000000,
+      "margin": -90,
+      "category": "memory",
+      "description": "Target: 10ms, Actual: 1ms"
+    },
+    {
+      "name": "scalability_1KB",
+      "duration": 5084,
+      "passed": true,
+      "target": 100000,
+      "margin": -94.916,
+      "category": "scalability",
+      "description": "Target: 100µs, Actual: 5.084µs"
+    },
+    {
+      "name": "scalability_10KB",
+      "duration": 6416,
+      "passed": true,
+      "target": 500000,
+      "margin": -98.7168,
+      "category": "scalability",
+      "description": "Target: 500µs, Actual: 6.416µs"
+    },
+    {
+      "name": "scalability_100KB",
+      "duration": 35875,
+      "passed": true,
+      "target": 2000000,
+      "margin": -98.20625,
+      "category": "scalability",
+      "description": "Target: 2ms, Actual: 35.875µs"
+    },
+    {
+      "name": "scalability_1MB",
+      "duration": 188542,
+      "passed": true,
+      "target": 5000000,
+      "margin": -96.22916000000001,
+      "category": "scalability",
+      "description": "Target: 5ms, Actual: 188.542µs"
+    },
+    {
+      "name": "concurrent_operations",
+      "duration": 3306083,
+      "passed": true,
+      "target": 100000000,
+      "margin": -96.693917,
+      "category": "concurrency",
+      "description": "Target: 100ms, Actual: 3.306083ms"
+    },
+    {
+      "name": "concurrent_input_processing",
+      "duration": 235875,
+      "passed": true,
+      "target": 100000000,
+      "margin": -99.764125,
+      "category": "concurrency",
+      "description": "Target: 100ms, Actual: 235.875µs"
+    },
+    {
+      "name": "buffer_creation",
+      "duration": 1566,
+      "passed": false,
+      "target": 500,
+      "margin": 213.20000000000002,
+      "category": "regression",
+      "description": "Target: 500ns, Actual: 1.566µs"
+    },
+    {
+      "name": "content_loading",
+      "duration": 2857,
+      "passed": true,
+      "target": 10000,
+      "margin": -71.43,
+      "category": "regression",
+      "description": "Target: 10µs, Actual: 2.857µs"
+    },
+    {
+      "name": "insert_operation",
+      "duration": 1258,
+      "passed": false,
+      "target": 1000,
+      "margin": 25.8,
+      "category": "regression",
+      "description": "Target: 1µs, Actual: 1.258µs"
+    },
+    {
+      "name": "key_lookup",
+      "duration": 2,
+      "passed": true,
+      "target": 100,
+      "margin": -98,
+      "category": "regression",
+      "description": "Target: 100ns, Actual: 2ns"
+    },
+    {
+      "name": "extreme_large_file",
+      "duration": 16637458,
+      "passed": true,
+      "target": 250000000,
+      "margin": -93.3450168,
+      "category": "stress",
+      "description": "Target: 250ms, Actual: 16.637458ms"
+    },
+    {
+      "name": "high_frequency_operations",
+      "duration": 32884375,
+      "passed": true,
+      "target": 200000000,
+      "margin": -83.5578125,
+      "category": "stress",
+      "description": "Target: 200ms, Actual: 32.884375ms"
+    },
+    {
+      "name": "memory_pressure_handling",
+      "duration": 116000000,
+      "passed": true,
+      "target": 200000000,
+      "margin": -42,
+      "category": "stress",
+      "description": "Target: 200ms, Actual: 116ms"
+    }
+  ],
+  "benchmarks": [],
+  "memory_stats": {
+    "initial_heap": 29038040,
+    "final_heap": 29052592,
+    "max_heap": 179634176,
+    "total_allocs": 488888112,
+    "gc_cycles": 56,
+    "gc_pause_total": 1335325,
+    "gc_pause_avg": 23845,
+    "leak_detected": false,
+    "leak_size": 14552,
+    "pool_efficiency": 0.85
+  },
+  "regressions": [
+    {
+      "test_name": "mode_transition",
+      "current_value": 292,
+      "baseline_value": 50,
+      "regression_pct": 484,
+      "is_regression": true,
+      "severity": "critical"
+    },
+    {
+      "test_name": "buffer_creation",
+      "current_value": 1566,
+      "baseline_value": 500,
+      "regression_pct": 213.20000000000002,
+      "is_regression": true,
+      "severity": "critical"
+    },
+    {
+      "test_name": "content_loading",
+      "current_value": 2857,
+      "baseline_value": 10000,
+      "regression_pct": -71.43,
+      "is_regression": false,
+      "severity": "minor"
+    },
+    {
+      "test_name": "insert_operation",
+      "current_value": 1258,
+      "baseline_value": 1000,
+      "regression_pct": 25.8,
+      "is_regression": true,
+      "severity": "major"
+    },
+    {
+      "test_name": "key_lookup",
+      "current_value": 2,
+      "baseline_value": 100,
+      "regression_pct": -98,
+      "is_regression": false,
+      "severity": "minor"
+    }
+  ],
+  "summary": {
+    "total_tests": 21,
+    "passed_tests": 19,
+    "failed_tests": 2,
+    "total_benchmarks": 0,
+    "overall_score": 99.25,
+    "memory_score": 98.5,
+    "speed_score": 100,
+    "regression_count": 3,
+    "critical_issues": 2,
+    "recommendation": "CRITICAL: Address critical performance regressions immediately"
+  }
+}
